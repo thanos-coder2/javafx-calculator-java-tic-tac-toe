@@ -1,0 +1,40 @@
+.root {
+    -fx-background-color: #1e1e1e;
+}
+
+/* Display */
+.display {
+    -fx-font-size: 28px;
+    -fx-background-color: #000000;
+    -fx-text-fill: #00ffcc;
+    -fx-padding: 10px;
+}
+
+/* Κουμπιά αριθμών */
+.number-button {
+    -fx-font-size: 18px;
+    -fx-background-color: #2d2d2d;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+}
+
+/* Κουμπιά πράξεων */
+.operator-button {
+    -fx-font-size: 18px;
+    -fx-background-color: #ff9500;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+}
+
+/* Clear */
+.clear-button {
+    -fx-font-size: 18px;
+    -fx-background-color: #ff3b3b;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+}
+
+/* Hover effect */
+.button:hover {
+    -fx-opacity: 0.85;
+}
